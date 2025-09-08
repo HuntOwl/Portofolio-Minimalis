@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <title>Document</title>
+</head>
+<body class="dark">
+    <div class="wrapper">
+    <!-- Header -->
+    <nav class="navBar">
+        <div class="navigasi">
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#project">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="toggleMode">
+                <img src="img/Dark mode.png" alt="Light">
+                <img src="img/Light mode.png" alt="Dark">
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Sect -->
+    <section class="hero animate-in" id="hero">
+        <h1 id="introText">Ijinkan Saya Memperkenalkan Diri <br>sebagai <br>Web Developer</h1>
+        <div id="cursorFollow"></div>
+        <div class="scrollDown">
+            <span class="mouse"></span>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Sect -->
+    <section class="about" id="about">
+        <img src="img/me1.jpg" alt="" class="profileImg">
+        <h2>About Me</h2>
+        <p>
+            Hai! Kenalin saya <strong>Muhammad Izzuddin Rifqi Kaffabih</strong> <br>saya adalah seorang pelajar SMK yang menyukai Web Development.
+        </p>
+        <h2>Pengalaman</h2>
+        <p>
+            saya memiliki pengalaman dalam membangun web menggunakan <b>HTML</b>, <b>CSS</b>, dan <b>JavaScript</b>.
+            saya juga memiliki pengalaman dalam menggunakan framework seperti <b>Bootstrap</b> dan <b>Jquery</b>.
+            Selain dibidang web frontend, saya juga memiliki pengalaman dalam menggunakan bahasa <b>PHP</b> serta <b>laragon</b> untuk membangun database sistem login.
+        </p>
+    </section>
+
+    <!-- Project Sect -->
+    <section class="project" id="project">
+        <h2>Project</h2>
+        <div class="gridProject">
+            <div class="projectCard">
+                <img src="img/Project1.png" alt="">
+                <h3>Music Player</h3>
+                <p>Project ini saya membuat menggunakan javascript,html,css. Music player
+                                ini ketika dijalankan maka akan mengubah latar yang awalnya merah menjadi video bergerak
+                                dan kaset/cover lagu akan memutar.</p>
+                <a href="https://huntowl.github.io/Music-Player/" class="btnProject" target="_blank">Lihat Project</a>
+            </div>
+            <div class="projectCard">
+                <img src="img/Project2.png" alt="">
+                <h3>Gallery</h3>
+                <p>Project ini dibuat dari html dan css, tujuan Project ini saya buat
+                                yaitu untuk memahami konsep Grid pada css.</p>
+                <a href="https://huntowl.github.io/Gallery/" class="btnProject" target="_blank">Lihat Project</a>
+            </div>
+            <div class="projectCard">
+                <img src="img/project3.png" alt="">
+                <h3>Artikel Dinamis</h3>
+                <p>Project ini saya buat menggunakan html,css,dan javascript. Pada project
+                                ini artikel dapat diubah judulnya,menambahkan komentar,dan menghapus komentar.</p>
+                <a href=" https://huntowl.github.io/Article-Dynamic/" class="btnProject" target="_blank">Lihat Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Sect -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <form action="" method="post">
+            <input type="text" name="nama" id="nama" placeholder="Your Name" required>
+            <input type="email" name="email" id="email" placeholder="Your Email" required>
+            <textarea name="pesan" id="pesan" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
